@@ -15,6 +15,8 @@
 [snimak ekrana](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/videos/video_snimak_ekrana10_5_2020.mp4)
 # 3. izveštaj
 - Dodati nivoi, kao i uslovi za napredovanje po nivoima
+- Planira se zamena loptice sa covečuljkom, dodavanje animacija slavlja pri prelasku sa nivoa,
+kao i animacija propadanja, dodavanje još nekog nivoa ...
 
 ![slika ekrana](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/screenshots/Screenshot%20from%202020-05-11%2012-47-43.png)
 
