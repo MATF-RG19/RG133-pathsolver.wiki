@@ -24,6 +24,7 @@
 # 4. izveštaj
 
 -Poboljšana animacija kvadrata, dodati još neki nivoi, napravljena animacija propadanja.
+
 -Planira se zamena loptice sa čovečuljkom, kao i finalna animacija slavlja čovečuljka nakon prelaska svih nivoa.
 
 ![Slika ekrana 1](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/screenshots/Screenshot%20from%202020-05-12%2012-29-57.png)
