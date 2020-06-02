@@ -32,3 +32,13 @@
 ![Slika ekrana 2](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/screenshots/Screenshot%20from%202020-05-12%2012-30-02.png)
 
 [snimak ekrana](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/videos/snimak_ekrana_12_5_2020.mp4)
+
+5. izveštaj
+
+-dodato praćenje nivoa
+
+![slika ekrana](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/screenshots/Screenshot%20from%202020-06-03%2001-08-38.png)
+ 
+[snimak ekrana](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/videos/snimak_ekrana.mp4)
+
+
