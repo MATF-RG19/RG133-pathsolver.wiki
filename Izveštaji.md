@@ -33,12 +33,25 @@
 
 [snimak ekrana](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/videos/snimak_ekrana_12_5_2020.mp4)
 
-5. izveštaj
+# 5. izveštaj
 
 -dodato praćenje nivoa
 
 ![slika ekrana](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/screenshots/Screenshot%20from%202020-06-03%2001-08-38.png)
  
 [snimak ekrana](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/videos/snimak_ekrana.mp4)
+
+
+# 6.izveštaj
+
+- dodate teksture u projekat
+- dodate funkcije za ucitavanje tekstura
+- refaktorisan kod , funkcije za animaciju su sada u main.c 
+
+![slika ekrana](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/screenshots/Screenshot%202020-06-12%2015:46:39.png)
+
+[snimak ekrana](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/videos/snimak_ekrana_12_06_2020.mp4)
+
+
 
 
