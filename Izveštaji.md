@@ -52,6 +52,17 @@
 
 [snimak ekrana](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/videos/snimak_ekrana_12_06_2020.mp4)
 
+# 7. izveštaj
+
+-dodat kompleksniji model igraca i animiran
+-manje izmene koda
+
+![slika ekrana](screenshots/Screenshot 2020-06-13 08:12:08.png)
+
+[snimak ekrana](https://github.com/MATF-RG19/RG133-pathsolver/blob/master/videos/snimak_ekrana13_062020.mp4)
+
+
+
 
 
 
